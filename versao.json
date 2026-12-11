@@ -1,9 +1,9 @@
 {
-  "versao": "1.8",
-  "url_exe": "https://github.com/celsowilliam/Toxi-Cleaner/releases/download/1.8/ToxiUnico-11-12.zip",
+  "versao": "1.9",
+  "url_exe": "https://github.com/celsowilliam/Toxi-Cleaner/releases/download/1.9/ToxiUnico-v7.zip",
   "novidades": [
-    "Novo app único (pré-lançamento): baixe o zip, extraia numa pasta e abra ToxiUnico.exe",
-    "Caça de smurf refeita: conta na GC, partidas, linha do tempo, hardware e HWID",
-    "Replay GC dentro do pacote e lista de racismo sem link no Limpar Toxi"
+    "Novo app único (pré-lançamento v7): baixe o zip, extraia a pasta inteira e abra ToxiUnico.exe",
+    "Modo fantasma: janela do navegador do robô escondida de vez, só aparece no login",
+    "Caça de smurf refeita e Replay GC dentro do pacote"
   ]
 }
