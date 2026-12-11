@@ -1,8 +1,8 @@
 {
-  "versao": "1.9",
-  "url_exe": "https://github.com/celsowilliam/Toxi-Cleaner/releases/download/1.9/ToxiUnico-v7.zip",
+  "versao": "2.0",
+  "url_exe": "https://github.com/celsowilliam/Toxi-Cleaner/releases/download/2.0/ToxiUnico-v8.zip",
   "novidades": [
-    "Novo app único (pré-lançamento v7): baixe o zip, extraia a pasta inteira e abra ToxiUnico.exe",
+    "Aviso de versão nova dentro do app (tela Início)",
     "Modo fantasma: janela do navegador do robô escondida de vez, só aparece no login",
     "Caça de smurf refeita e Replay GC dentro do pacote"
   ]
