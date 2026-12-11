@@ -1,11 +1,9 @@
 {
-  "versao": "1.7",
-  "url_exe": "https://github.com/celsowilliam/Toxi-Cleaner/releases/download/1.7/gc_toxicidade_bot.exe",
+  "versao": "1.8",
+  "url_exe": "https://github.com/celsowilliam/Toxi-Cleaner/releases/download/1.8/ToxiUnico-11-12.zip",
   "novidades": [
-    "Conexão com a equipe pelo código único: digite só o código na primeira abertura",
-    "Novo app unificado: ToxiCleaner + Garga Intel numa janela só",
-    "Limpeza confere o número do report antes de ler e de gravar",
-    "Duplicado grava Inválido com o link do report válido; Drive sem acesso grava o link de um print",
-    "Scanner com comparação de contas e Punição aceita a URL do painel"
+    "Novo app único (pré-lançamento): baixe o zip, extraia numa pasta e abra ToxiUnico.exe",
+    "Caça de smurf refeita: conta na GC, partidas, linha do tempo, hardware e HWID",
+    "Replay GC dentro do pacote e lista de racismo sem link no Limpar Toxi"
   ]
 }
